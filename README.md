@@ -21,7 +21,7 @@ I build software that comes with its own evidence: Windows diagnostics confirmed
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **WinPulse** | Windows performance diagnostics: C++ collector, ETW-confirmed findings | C++17 · Win32/PDH · ETW · C# · Python · React | private (walkthrough on request) |
-| **Return Evidence Integrity Engine** | Explainable risk score for e-commerce return photos (pHash reuse, ELA forensics, SKU match) | FastAPI · NumPy · React · Docker | [code](https://github.com/Ronitjaiswal1/return-evidence-integrity-engine) |
+| **Return Evidence Integrity Engine** | Explainable risk score for e-commerce return photos (pHash reuse, ELA forensics, SKU match) | FastAPI · NumPy · React · Docker | [live demo](https://ronitjaiswal1.github.io/return-evidence-integrity-engine/) · [code](https://github.com/Ronitjaiswal1/return-evidence-integrity-engine) |
 | **Multilingual Entity Resolution** | 1.73M business records across 3 countries, Amazon ML Challenge 2026 (team of 4) | LightGBM · E5 · cross-encoder | not published yet (team) |
 | **techdoc** | English → Hindi technical documents with LaTeX preserved byte-for-byte | PaddleOCR · IndicTrans2 · FastAPI · Next.js | [code](https://github.com/Ronitjaiswal1/techdoc) |
 | **Traffic Impedance System** | Single-camera vehicle speed on curved roads and level of service (IIT Bombay) | YOLOv8 · ByteTrack · OpenCV | private |
@@ -54,7 +54,7 @@ I build software that comes with its own evidence: Windows diagnostics confirmed
 4. Claim-vs-photo consistency
 5. Digital integrity: **Error Level Analysis**, noise and EXIF forensics
 
-These feed a transparent aggregator, which outputs a 0–100 score, a LOW/MEDIUM/HIGH tier, a recommended action and the merchant's ₹ impact. **362 tests**, including red-team cases, and a **SHA-256-frozen** evaluation holdout that is re-verified in CI.
+These feed a transparent aggregator, which outputs a 0–100 score, a LOW/MEDIUM/HIGH tier, a recommended action and the merchant's ₹ impact. **366 tests**, including red-team cases, and a **SHA-256-frozen** evaluation holdout that is re-verified in CI.
 
 </details>
 
