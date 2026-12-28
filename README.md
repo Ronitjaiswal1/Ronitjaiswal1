@@ -23,7 +23,7 @@ I build software that comes with its own evidence: Windows diagnostics confirmed
 | **WinPulse** | Windows performance diagnostics: C++ collector, ETW-confirmed findings | C++17 · Win32/PDH · ETW · C# · Python · React | private (walkthrough on request) |
 | **Return Evidence Integrity Engine** | Explainable risk score for e-commerce return photos (pHash reuse, ELA forensics, SKU match) | FastAPI · NumPy · React · Docker | [live demo](https://ronitjaiswal1.github.io/return-evidence-integrity-engine/) · [code](https://github.com/Ronitjaiswal1/return-evidence-integrity-engine) |
 | **Multilingual Entity Resolution** | 1.73M business records across 3 countries, Amazon ML Challenge 2026 (team of 4) | LightGBM · E5 · cross-encoder | not published yet (team) |
-| **techdoc** | English → Hindi technical documents with LaTeX preserved byte-for-byte | PaddleOCR · IndicTrans2 · FastAPI · Next.js | [code](https://github.com/Ronitjaiswal1/techdoc) |
+| **techdoc** | English → Hindi technical documents with LaTeX preserved byte-for-byte | PaddleOCR · IndicTrans2 · FastAPI · Next.js | [live demo](https://ronitjaiswal1.github.io/techdoc/) · [code](https://github.com/Ronitjaiswal1/techdoc) |
 | **Traffic Impedance System** | Single-camera vehicle speed on curved roads and level of service (IIT Bombay) | YOLOv8 · ByteTrack · OpenCV | private |
 | **Driftline** | Quant-finance learning platform with server-graded questions | Next.js 16 · PostgreSQL · Drizzle | [live](https://quanthelp.vercel.app) |
 | **DU TnP Cell website** | Official placement-cell site + CMS, in production (team) | Next.js · Strapi 5 · GCP Cloud Run | [live](https://tnpfot.du.ac.in) |
