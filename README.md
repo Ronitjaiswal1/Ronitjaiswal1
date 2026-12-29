@@ -6,8 +6,11 @@
 <p align="center">
   <a href="https://ronitjaiswal1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ronitjaiswal1.github.io-c2410c?style=for-the-badge"></a>
   <a href="https://ronitjaiswal1.github.io/rebuilt-pixel/"><img alt="Rebuilt Pixel" src="https://img.shields.io/badge/Studio-Rebuilt%20Pixel-1c1b19?style=for-the-badge"></a>
-  <a href="https://quanthelp.vercel.app"><img alt="Driftline live" src="https://img.shields.io/badge/Live-Driftline-2f6f4f?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/ronitjaiswal-rj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ronitjaiswal--rj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:satyamjeeisc@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-satyamjeeisc%40gmail.com-2f6f4f?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
+
+B.Tech CSE (AI & ML) at the **University of Delhi** · **IASc–INSA–NASI Summer Research Fellow 2026** (IIT Bombay) · IEEE Student Chapter Vice Chair.
 
 I build software that comes with its own evidence: Windows diagnostics confirmed by **ETW traces**, ML pipelines scored on **frozen held-out sets**, and production web apps that real students and recruiters use. Every number below keeps the conditions it was measured under.
 
@@ -21,6 +24,7 @@ I build software that comes with its own evidence: Windows diagnostics confirmed
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **WinPulse** | Windows performance diagnostics: C++ collector, ETW-confirmed findings | C++17 · Win32/PDH · ETW · C# · Python · React | private (walkthrough on request) |
+| **FabricOps** | Multi-tenant platform reliability on Kubernetes: autoscaling, failover, noisy-neighbour isolation | k3s · Helm · Celery · Redis · Prometheus · Jaeger · k6 | local (walkthrough on request) |
 | **Return Evidence Integrity Engine** | Explainable risk score for e-commerce return photos (pHash reuse, ELA forensics, SKU match) | FastAPI · NumPy · React · Docker | [live demo](https://ronitjaiswal1.github.io/return-evidence-integrity-engine/) · [code](https://github.com/Ronitjaiswal1/return-evidence-integrity-engine) |
 | **Multilingual Entity Resolution** | 1.73M business records across 3 countries, Amazon ML Challenge 2026 (team of 4) | LightGBM · E5 · cross-encoder | not published yet (team) |
 | **techdoc** | English → Hindi technical documents with LaTeX preserved byte-for-byte | PaddleOCR · IndicTrans2 · FastAPI · Next.js | [live demo](https://ronitjaiswal1.github.io/techdoc/) · [code](https://github.com/Ronitjaiswal1/techdoc) |
@@ -117,10 +121,20 @@ PP-StructureV3 parses layout, OCR, formulas and reading order. IndicTrans2 trans
 
 ## Experience
 
-- **IIT Bombay**: research intern, computer vision (2026). Built the Traffic Impedance System.
-- **IIST**: research intern, agent-based modelling (2026). GIS simulations of India.
+- **IIT Bombay**: research intern as an IASc–INSA–NASI Summer Research Fellow (Jun – Jul 2026). Built the Traffic Impedance System.
+- **Indian Institute of Space Science & Technology**: research intern, agent-based modelling (Jun – Jul 2025). NetLogo models on GIS data.
 - **Training & Placement Cell, Faculty of Technology, University of Delhi**: web developer, team (2026). Built and deployed the official site on Google Cloud.
 - **Rebuilt Pixel**: founder. An AI & tech services studio offering AI solutions, web and app development, data & ML, and cloud/DevOps.
+
+## Recognition
+
+- **IASc–INSA–NASI Summer Research Fellow 2026**
+- **International Space Games 2026** (HSE University, Russia): Team India researcher; space life-support research at Earth Laboratory, IIT Roorkee
+- **Smart India Hackathon 2024**: National Grand Finale finalist (DTC bus-scheduling prototype)
+- **Amazon ML Challenge**: rank 1906 in 2026, top 5% in 2025
+- **Cloudflare Hackathon** winner · **1st**, Kirori Mal College Hackathon 2025 · **3rd**, IIIT Delhi Tech Crisis 2025
+- Finalist: India Innovates 2026 · GfG Hack for Viksit Bharat 2026
+- **IEEE Student Chapter Vice Chair**, Faculty of Technology, University of Delhi
 
 <details>
 <summary><b>More projects</b></summary>
